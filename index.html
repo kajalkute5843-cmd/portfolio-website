@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kajal | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #243047; background: #f5f7fb; }
+    header { background: #172554; color: white; padding: 24px 8%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    header h1 { font-size: 1.7rem; }
+    nav ul { display: flex; gap: 22px; list-style: none; }
+    nav a { color: white; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #93c5fd; }
+    main { max-width: 1050px; margin: auto; padding: 28px 20px; }
+    section { background: white; margin: 22px 0; padding: 30px; border-radius: 14px; box-shadow: 0 5px 18px #17255412; }
+    .hero { display: flex; align-items: center; gap: 28px; background: #eaf1ff; }
+    .hero img { width: 150px; height: 150px; border-radius: 50%; border: 5px solid white; }
+    h2 { color: #1d4ed8; margin-bottom: 12px; }
+    .skills { display: flex; flex-wrap: wrap; gap: 12px; padding-left: 20px; }
+    .skills li { background: #dbeafe; padding: 8px 16px; border-radius: 20px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { border: 1px solid #dbe3f0; padding: 18px; border-radius: 12px; background: #fbfdff; }
+    .card img { width: 100%; height: 110px; object-fit: cover; border-radius: 8px; margin-bottom: 10px; }
+    form { display: grid; gap: 12px; max-width: 600px; }
+    input, textarea { width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 7px; font: inherit; }
+    button { background: #1d4ed8; color: white; border: 0; padding: 12px 20px; border-radius: 7px; cursor: pointer; }
+    footer { text-align: center; padding: 22px; background: #172554; color: white; margin-top: 25px; }
+    @media (max-width: 700px) { header, .hero { flex-direction: column; text-align: center; } nav ul { justify-content: center; flex-wrap: wrap; } .cards { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kajal Kute</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Introduction">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Crect width='100%25' height='100%25' fill='%23bfdbfe'/%3E%3Ccircle cx='90' cy='65' r='34' fill='%233b82f6'/%3E%3Cpath d='M25 180 Q35 105 90 112 Q145 105 155 180' fill='%231e3a8a'/%3E%3C/svg%3E" alt="Illustrated profile avatar of a student">
+      <div>
+        <h2>Hello, I'm Kajal!</h2>
+        <p>Second-year engineering student | Aspiring web developer</p>
+        <p>I enjoy learning technology and building useful, simple websites.</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am an enthusiastic engineering student interested in web development, programming and creative problem-solving. I like learning new tools and turning ideas into practical projects. My goal is to become a skilled and successful engineer.</p>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul class="skills">
+        <li>HTML</li><li>CSS</li><li>Python</li><li>C Programming</li><li>Problem Solving</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='120'%3E%3Crect width='100%25' height='100%25' fill='%23dbeafe'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-size='20' fill='%231e40af'%3EPortfolio%3C/text%3E%3C/svg%3E" alt="Blue illustration labelled portfolio">
+          <h3>Personal Portfolio</h3><p>A responsive webpage to introduce my skills and work.</p>
+        </article>
+        <article class="card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='120'%3E%3Crect width='100%25' height='100%25' fill='%23dcfce7'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-size='20' fill='%23166534'%3EWater%3C/text%3E%3C/svg%3E" alt="Green illustration labelled water">
+          <h3>Smart Water Dispenser</h3><p>A concept for an automatic water dispensing system.</p>
+        </article>
+        <article class="card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='120'%3E%3Crect width='100%25' height='100%25' fill='%23fef3c7'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-size='20' fill='%2392400e'%3EAI Maze%3C/text%3E%3C/svg%3E" alt="Yellow illustration labelled AI maze">
+          <h3>AI Maze Solver</h3><p>A Python project that explores paths through a maze.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="Enter your email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p><small>Demo form: connect it to a form service or backend to receive messages.</small></p>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Kajal Kute | Student Portfolio</p></footer>
+</body>
+</html>
